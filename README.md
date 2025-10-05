@@ -1,0 +1,2 @@
+# Praktikkum5Polymordanabstraction2403013
+Polymorphism dan Abstraction 
